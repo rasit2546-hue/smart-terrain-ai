@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Terrain Analysis Hub</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+}
+header {
+    background: #1f4e79;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    background: #163a5f;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+section {
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+}
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+footer {
+    background: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+button {
+    background: #1f4e79;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Smart Terrain Analysis Hub</h1>
+    <p>ศูนย์รวมความรู้การใช้ AI วิเคราะห์ภูมิประเทศและภัยพิบัติ</p>
+</header>
+
+<nav>
+    <a href="#about">เกี่ยวกับ</a>
+    <a href="#ai">AI กับ GIS</a>
+    <a href="#disaster">ภัยพิบัติ</a>
+    <a href="#contact">ติดต่อ</a>
+</nav>
+
+<section id="about">
+<div class="card">
+<h2>เกี่ยวกับเว็บไซต์</h2>
+<p>เว็บไซต์นี้จัดทำขึ้นเพื่อเผยแพร่ความรู้เกี่ยวกับการประยุกต์ใช้ AI ร่วมกับระบบสารสนเทศภูมิศาสตร์ (GIS) และโดรน เพื่อการวิเคราะห์พื้นที่และการจัดการภัยพิบัติอย่างมีประสิทธิภาพ</p>
+</div>
+</section>
+
+<section id="ai">
+<div class="card">
+<h2>AI กับการวิเคราะห์ภูมิประเทศ</h2>
+<p>AI สามารถช่วยตรวจจับความลาดชัน (Slope), ทิศทางลาด (Aspect) และวิเคราะห์ความเสี่ยงดินถล่มจากภาพถ่ายโดรนหรือภาพถ่ายดาวเทียม</p>
+<button onclick="showMessage()">ดูประโยชน์ของ AI</button>
+<p id="demo"></p>
+</div>
+</section>
+
+<section id="disaster">
+<div class="card">
+<h2>การประยุกต์ใช้เพื่อรับมือภัยพิบัติ</h2>
+<ul>
+<li>ตรวจจับพื้นที่เสี่ยงน้ำท่วม</li>
+<li>วิเคราะห์พื้นที่ดินถล่ม</li>
+<li>วางแผนการอพยพ</li>
+<li>ติดตามการเปลี่ยนแปลงของพืชพรรณ</li>
+</ul>
+</div>
+</section>
+
+<section id="contact">
+<div class="card">
+<h2>ติดต่อผู้จัดทำ</h2>
+<p>จัดทำโดย: นักศึกษาสาขาภูมิสารสนเทศ</p>
+<p>อีเมล: example@email.com</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Smart Terrain Analysis Hub | พัฒนาโดยใช้ AI</p>
+</footer>
+
+<script>
+function showMessage() {
+document.getElementById("demo").innerHTML =
+"AI ช่วยลดเวลาในการวิเคราะห์ข้อมูลขนาดใหญ่ เพิ่มความแม่นยำ และช่วยตัดสินใจได้รวดเร็วขึ้น";
+}
+</script>
+
+</body>
+</html>
